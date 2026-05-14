@@ -1,0 +1,6 @@
+vessel_id,vessel_name,arrival_port,departure_port,cargo_type,cargo_weight_tons,fuel_consumption,arrival_timestamp,departure_timestamp,weather_condition,delay_minutes,country_origin
+1001,Ocean Star,Nassau,Freeport,Food,1200,5000,2026-05-01 08:00:00,2026-05-01 18:00:00,Clear,15,USA
+1002,Island Trader,Freeport,Nassau,Construction Materials,2400,7200,2026-05-02 07:30:00,2026-05-02 20:00:00,Rain,45,Jamaica
+1003,Caribbean Queen,Nassau,Abaco,Fuel,3500,9100,2026-05-03 06:00:00,2026-05-03 21:00:00,Storm,120,Trinidad
+1004,Sea Voyager,Abaco,Nassau,Electronics,900,4100,2026-05-04 09:00:00,2026-05-04 16:00:00,Clear,10,USA
+1005,Tropical Wave,Freeport,Eleuthera,Medical Supplies,700,3000,2026-05-05 10:00:00,2026-05-05 17:00:00,Cloudy,25,Canada

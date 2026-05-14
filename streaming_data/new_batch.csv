@@ -1,0 +1,4 @@
+vessel_id,vessel_name,arrival_port,departure_port,cargo_type,cargo_weight_tons,fuel_consumption,arrival_timestamp,departure_timestamp,weather_condition,delay_minutes,country_origin
+1008,Island Navigator,Abaco,Nassau,Medical Supplies,950,3900,2026-05-06 12:00:00,2026-05-06 19:00:00,Cloudy,18,Canada
+1009,Caribbean Explorer,Nassau,Freeport,Electronics,1100,4500,2026-05-07 08:30:00,2026-05-07 17:00:00,Clear,12,USA
+1010,Sea Breeze,Freeport,Abaco,Fuel,4000,10000,2026-05-07 09:00:00,2026-05-07 23:00:00,Storm,90,Trinidad

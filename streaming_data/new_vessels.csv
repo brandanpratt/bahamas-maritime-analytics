@@ -1,0 +1,3 @@
+vessel_id,vessel_name,arrival_port,departure_port,cargo_type,cargo_weight_tons,fuel_consumption,arrival_timestamp,departure_timestamp,weather_condition,delay_minutes,country_origin
+1006,Atlantic Carrier,Nassau,Bimini,Food,1500,5200,2026-05-06 08:00:00,2026-05-06 16:00:00,Clear,20,USA
+1007,Ocean Freight,Freeport,Nassau,Construction Materials,2800,7600,2026-05-06 09:00:00,2026-05-06 22:00:00,Rain,55,Jamaica
